@@ -2,4 +2,4 @@
 # Installation
 # Usage
 # Extension
-![server extension](file:///C:/Users/mleit/Desktop/wiki/Diapositivo2.PNG)
+![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension.PNG)
