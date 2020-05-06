@@ -23,6 +23,7 @@
 ### Fitbit
 - Own OS
 - REST API
+- Bought by Goolge in 2019
 ### Garming
 - Own OS
 - REST API
