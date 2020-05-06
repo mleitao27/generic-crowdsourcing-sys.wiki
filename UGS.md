@@ -22,5 +22,7 @@
 - Wear OS (Google)
 ### Fitbit
 - Own OS
+- REST API
 ### Garming
 - Own OS
+- REST API
