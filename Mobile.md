@@ -13,6 +13,7 @@ The language picking mechanism allows building a multi-language application and 
 - Portuguese (pt);
 - Russian (ru);
 - Spanish (es);
+
 For more languages, contact the generic-crowdsourcing-sys developers or wait for updates.  
 
 This state will take the values provided in the languages array from the configuration file (**./mobile/extension/config.js**) and will be passed to other screens as a navigation param. The array is required and should contain at least one of the language codes provided above.  
