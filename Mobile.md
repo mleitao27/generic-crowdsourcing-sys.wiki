@@ -6,7 +6,7 @@
 ![mobile screens](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_screens.PNG)
 
 ## Screens and Navigation
-There are several screens in the application and the navigation between screen was developed using React Navigation(https://reactnavigation.org/)
+There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/)
 
 ### MainScreen
 ### MenuScreen
