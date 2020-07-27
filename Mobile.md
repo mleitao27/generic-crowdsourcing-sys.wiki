@@ -4,7 +4,8 @@
 # Features
 # NOTES
 ![mobile screens](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_screens.PNG)
-## Navigation
+
+## Screens and Navigation
 ## Language Picker
 The language picking mechanism allows building a multi-language application and consist of a button in the login screen (**./mobile/components/LanguagePicker.js**) to switch language by swiching the value of a react state. The possible languages for the generic part are:
 
