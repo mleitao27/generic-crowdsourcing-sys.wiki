@@ -4,7 +4,7 @@
 # Features
 
 ## Screens and Navigation
-There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument.
+There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument. The application default screens are described below as it is the flow between them.
 
 ![mobile screens](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_screens.PNG)
 
