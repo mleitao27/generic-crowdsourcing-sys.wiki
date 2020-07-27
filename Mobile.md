@@ -17,7 +17,7 @@ The MenuScreen is arrived at after the user succefully logging in and from there
 The RegisterScreen allows a new user to register him or herself in the system through the register survey found in this screen. This screen is accessible throught the login screen and allows to navigate to that same screen by filling the register form or by hitting the back button.
 
 ### ProfileScreen, ResultsScreen and SurveyScreen
-The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**), SurveyScreen (**./mobile/screens/SurveyScreen.js**)
+The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**) and SurveyScreen (**./mobile/screens/SurveyScreen.js**) are screens available in the generic system but that must be developed in the system extension in order to better fit the systems specifications.
 
 ## Language Picker
 The language picking mechanism allows building a multi-language application and consist of a button in the login screen (**./mobile/components/LanguagePicker.js**) to switch language by swiching the value of a react state. The possible languages for the generic part are:
