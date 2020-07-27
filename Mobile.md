@@ -30,6 +30,6 @@ For more languages, contact the generic-crowdsourcing-sys developers or wait for
 
 This state will take the values provided in the languages array from the configuration file (**./mobile/extension/config.js**) and will be passed to other screens as a navigation param. The array is required and should contain at least one of the language codes provided above.
 
-## Activation
-
 In each screen this state containing the language value will be used as a key for a dictionary from a JSON object to translate both generic screens (**./mobile/extension/dictionaryExtension.json**) and extension screens (**./mobile/data/dictionary.json**). The translation of the extension screens is full responsability of the system programmer.
+
+## Activation
