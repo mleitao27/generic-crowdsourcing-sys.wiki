@@ -5,6 +5,7 @@ The mobile app follows the schema of the rest of the system, it has a generic pa
 
 # Installation
 1 - Download [NodeJS](https://nodejs.org/en/)
+
 2 - Get the command line tool
 ```
 $ npm install expo-cli --global
