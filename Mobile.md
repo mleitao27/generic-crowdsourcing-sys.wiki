@@ -1,6 +1,10 @@
 # Description
+This section is dedicated to the mobile application part of the system. The mobile application was built using the [React Native](https://reactnative.dev/) framework, making available for both Android and iOS. For the development of the app was used [Expo](https://expo.io/) which is a framework and platform for universal React applications that offers a set of tools and services to facilitate the development, building and deployment of iOS, Android and web apps.
+
 # Installation
+
 # Usage
+
 # Features
 ## Screens and Navigation
 There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument. The application default screens are described below as it is the flow between them.
@@ -17,8 +21,7 @@ The MenuScreen is arrived at after the user succefully logging in and from there
 The RegisterScreen allows a new user to register him or herself in the system through the register survey found in this screen. This screen is accessible throught the login screen and allows to navigate to that same screen by filling the register form or by hitting the back button.
 
 ### ProfileScreen, ResultsScreen and SurveyScreen
-The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**) and SurveyScreen (**./mobile/screens/SurveyScreen.js**) are screens available in the generic system but that must be developed in the system extension in order to better fit the systems specifications.
-
+The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**) and SurveyScreen (**./mobile/screens/SurveyScreen.js**) are screens available in the generic system but that must be developed in the system extension in order to better fit the systems specifications. These screens available from the MenuScreen simply render the ProfileScreenExtension (**./mobile/extension/ProfileScreenExtension.js**), ResultsScreenExtension (**./mobile/extension/ResultsScreenExtension.js**) and SurveyScreenExtension (**./mobile/extension/SurveyScreenExtension .js**) components that should be present in the mobile extension (see Extension section) and should contain application specific features in order to make the application meet the researcher's needs.
 ## Language Picker
 The language picking mechanism allows building a multi-language application and consist of a button in the login screen (**./mobile/components/LanguagePicker.js**) to switch language by swiching the value of a react state. The possible languages for the generic part are:
 
