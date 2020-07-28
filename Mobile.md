@@ -1,6 +1,8 @@
 # Description
 This section is dedicated to the mobile application part of the system. The mobile application was built using the [React Native](https://reactnative.dev/) framework, making available for both Android and iOS. For the development of the app was used [Expo](https://expo.io/) which is a framework and platform for universal React applications that offers a set of tools and services to facilitate the development, building and deployment of iOS, Android and web apps.
 
+The mobile app follows the schema of the rest of the system, it has a generic part that implement the basic functionalities and makes the integration with the remaining parts of the system and it also has a specific part. This specific part can be found in its totality in the extension folder and it is composed of a series components and functions that are yet to be developed by each programmer in order to implement the wanted features. The extension folder must also include the components and functions provided in the template in order to connect with the generic part, these function and components may and should suffer changes in order to integrate the specific features that the programmer needs to implement.
+
 # Installation
 
 # Usage
