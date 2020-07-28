@@ -4,8 +4,29 @@ This section is dedicated to the mobile application part of the system. The mobi
 The mobile app follows the schema of the rest of the system, it has a generic part that implement the basic functionalities and makes the integration with the remaining parts of the system and it also has a specific part. This specific part can be found in its totality in the extension folder and it is composed of a series components and functions that are yet to be developed by each programmer in order to implement the wanted features. The extension folder must also include the components and functions provided in the template in order to connect with the generic part, these function and components may and should suffer changes in order to integrate the specific features that the programmer needs to implement.
 
 # Installation
+1 - Download [NodeJS](https://nodejs.org/en/)
+2 - Get the command line tool
+```
+$ npm install expo-cli --global
+```
+3 - Clone repo
+```
+$ git clone https://github.com/mleitao27/generic-crowdsourcing-sys.git
+```
+4 - Enter the mobile directory
+```
+$ cd generic-crowdsourcing-sys/mobile
+```
+5 - Install dependencies
+```
+$ npm install
+```
+6 - Run expo
+```
+$ expo start
+```
 
-# Usage
+# Extension
 
 # Features
 ## Screens and Navigation
@@ -35,7 +56,7 @@ The language picking mechanism allows building a multi-language application and 
 - Russian (ru);
 - Spanish (es);
 
-For more languages, contact the generic-crowdsourcing-sys developers or wait for updates. Most of the translations were made using Google Translator, if there is something wrong with them please raise an issue or contact the developers.
+NOTE: For more languages, contact the generic-crowdsourcing-sys developers or wait for updates. Most of the translations were made using Google Translator, if there is something wrong with them please raise an issue or contact the developers.
 
 This state will take the values provided in the languages array from the configuration file (**./mobile/extension/config.js**) and will be passed to other screens as a navigation param. The array is required and should contain at least one of the language codes provided above.
 
