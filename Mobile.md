@@ -35,7 +35,7 @@ The language picking mechanism allows building a multi-language application and 
 - Russian (ru);
 - Spanish (es);
 
-For more languages, contact the generic-crowdsourcing-sys developers or wait for updates.  
+For more languages, contact the generic-crowdsourcing-sys developers or wait for updates. Most of the translations were made using Google Translator, if there is something wrong with them please raise an issue or contact the developers.
 
 This state will take the values provided in the languages array from the configuration file (**./mobile/extension/config.js**) and will be passed to other screens as a navigation param. The array is required and should contain at least one of the language codes provided above.
 
