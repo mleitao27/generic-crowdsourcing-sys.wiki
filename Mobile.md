@@ -10,18 +10,22 @@ The mobile app follows the schema of the rest of the system, it has a generic pa
 ```
 $ npm install expo-cli --global
 ```
+
 3 - Clone repo
 ```
 $ git clone https://github.com/mleitao27/generic-crowdsourcing-sys.git
 ```
+
 4 - Enter the mobile directory
 ```
 $ cd generic-crowdsourcing-sys/mobile
 ```
+
 5 - Install dependencies
 ```
 $ npm install
 ```
+
 6 - Run expo
 ```
 $ expo start
