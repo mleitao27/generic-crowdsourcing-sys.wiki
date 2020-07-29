@@ -56,14 +56,21 @@ There are several screens in the application and the navigation between screen w
 ### MainScreen (./mobile/screens/MainScreen.js)
 The MainScreen consists of the first screen that the user sees when enters the app. There is presented the login form. From this screen the user can navigate to the MenuScreen if the login is completed or the RegisterScreen if the appropriate button is pressed. The navigation to the MenuScreen is made my simply rendering the MenuScreen component over the entire content of the MainScreen  while to go to the RegisterScreen the **navigate()** method is used.
 
+![main screen](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/main_screen.PNG)
+
 ### MenuScreen (./mobile/screens/MenuScreen.js)
 The MenuScreen is arrived at after the user succefully logging in and from there is possible to visit the ProfileScreen, ResultsScreen and SurveyScreen using the appropriate buttons and also to go back to the login form in the MainScreen throught the Logout button. As indicated by its name this screen functionality is to serve as a menu from where is possible to go to all the app's functionality screens mention before and so its content consists of four buttons to possibilitate this navigation. The navigation to the ProfileScreen, ResultsScreen and SurveyScreen is made using the **navigate()** method again while when logging the user out of the system triggers the unmount of the MenuScreen from the MainScreen component, rendering its original content, the login form.
+
+![menuscreen](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/menu_screen.PNG)
 
 ### RegisterScreen (./mobile/screens/RegisterScreen.js)
 The RegisterScreen allows a new user to register him or herself in the system through the register survey found in this screen. This screen is accessible throught the login screen and allows to navigate to that same screen by filling the register form or by hitting the back button.
 
+![registerscreen](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/register_screen.PNG)
+
 ### ProfileScreen, ResultsScreen and SurveyScreen
 The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**) and SurveyScreen (**./mobile/screens/SurveyScreen.js**) are screens available in the generic system but that must be developed in the system extension in order to better fit the systems specifications. These screens available from the MenuScreen simply render the ProfileScreenExtension (**./mobile/extension/ProfileScreenExtension.js**), ResultsScreenExtension (**./mobile/extension/ResultsScreenExtension.js**) and SurveyScreenExtension (**./mobile/extension/SurveyScreenExtension .js**) components that should be present in the mobile extension (see Extension section) and should contain application specific features in order to make the application meet the researcher's needs.
+
 ## Language Picker
 The language picking mechanism allows building a multi-language application and consist of a button in the login screen (**./mobile/components/LanguagePicker.js**) to switch language by swiching the value of a react state. The possible languages for the generic part are:
 
