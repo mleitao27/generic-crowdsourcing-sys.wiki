@@ -36,7 +36,9 @@ $ expo start
 7 - Extend the system, creating your own app!
 
 # Extension
-The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
+The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:7
+
+![mobile extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension.PNG)
 
 # Features
 ## Screens and Navigation
