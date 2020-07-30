@@ -141,10 +141,12 @@ The extension(**./mobile/extension**) folder is the part of the system dedicated
 
 <img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension.PNG" width="250">
 
-![mobile extension usage](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension_usage.png)
+## Files
+### activationHandler.js and activationJSON.json
+### config.js
+### dictionaryExtension.json
+### OAuthButtons.js
+### ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
 
-## activationHandler.js and activationJSON.json
-## config.js
-## dictionaryExtension.json
-## OAuthButtons.js
-## ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
+## Iteractions
+![mobile extension usage](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension_usage.png)
