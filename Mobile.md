@@ -35,18 +35,6 @@ $ expo start
 
 7 - Extend the system, creating your own app!
 
-# Extension
-The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
-
-<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension.PNG" width="250">
-
-## activationHandler.js
-## activationJSON.json
-## config.js
-## dictionaryExtension.json
-## OAuthButtons.js
-## ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
-
 # Features
 ## Screens and Navigation
 There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument. The application default screens are described below as it is the flow between them.
@@ -89,3 +77,15 @@ This state will take the values provided in the languages array from the configu
 In each screen this state containing the language value will be used as a key for a dictionary from a JSON object to translate both generic screens (**./mobile/extension/dictionaryExtension.json**) and extension screens (**./mobile/data/dictionary.json**). The translation of the extension screens is full responsability of the system programmer. If a language is present in the configuration array but does not have an entry in the dictionary extension an error will occur.
 
 ## Activation
+
+# Extension
+The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
+
+<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension.PNG" width="250">
+
+## activationHandler.js
+## activationJSON.json
+## config.js
+## dictionaryExtension.json
+## OAuthButtons.js
+## ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
