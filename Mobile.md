@@ -126,7 +126,7 @@ The following json must be added to the array when the activity activation mode 
 ```
 
 ### time
-The following json must be added to the array when the time activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+The following json must be added to the array when the time activation mode should be selected. In this activation mode the user should receive notifications after the **start** time and before the **end** time specified in the json file. This mode can be combined with other modes in oreder to limit the notifications to a specific time of the day. No implementation for this activation mode's handler is provided in the activationHandler template.
 
 ```json
 {
