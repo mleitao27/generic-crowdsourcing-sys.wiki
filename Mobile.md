@@ -152,7 +152,7 @@ Object containing all the configuration variables essencial to the proper functi
 The dictionaryExtension is a json file that handles the translation of the extension part of the app. All the text from the extension that has to be translated should have an entry in the dictionaryExtension for every language selected in the configuration language array.
 
 ### OAuthButtons.js
-
+OAuthButtons consist of two buttons in both login and register screens, these buttons allow to authenticate the app's users using credentials from third party platforms. In the template is provided an implementation to authenticate with Google or Facebook. In this file there are both the functions to retrieve the keys and ids from these platforms using the corresponding credentials and the functions responsible to authenticate with the generic-crowdsourcing-system server. This file can altered to added new third party platforms to authenticate with or even remove the provided ones.
 
 ### ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
 These files are provided in the template but they are empty, they must be used by the programmer to implement the corresponding screens (Profile, Results and Survey) in order to display the most appropriate content to the application usage.
