@@ -149,4 +149,6 @@ The extension(**./mobile/extension**) folder is the part of the system dedicated
 ### ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
 
 ## Iteractions
+The main interactions that occur between the generic part of the system and the extension are demonstrated bellow. These interactions involve getting the server URL for all the HTTP requests made, the oauth credentials for the login with Google and Facebook, the screens' extension for the application specific screens and the handler and JSON for the notification activation mechanism.
+
 ![mobile extension usage](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_extension_usage.png)
