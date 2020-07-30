@@ -136,6 +136,8 @@ The following json must be added to the array when the time activation mode shou
 }
 ```
 
+Because some activation modes may require to use the task manager the handling of the activationJSON is made in the main app file (**./mobile/App.js**) before rendering the navigator containing the entire app.
+
 # Extension
 The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
 
@@ -143,6 +145,8 @@ The extension(**./mobile/extension**) folder is the part of the system dedicated
 
 ## Files
 ### activationHandler.js and activationJSON.json
+The activatioHandler.js as mentioned before should contain a function that receives the activation mode from the JSON file.
+
 ### config.js
 ### dictionaryExtension.json
 ### OAuthButtons.js
