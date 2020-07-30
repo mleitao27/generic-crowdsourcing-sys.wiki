@@ -89,6 +89,7 @@ The following json must be added to the array when no activation mode should be 
 ``` 
 
 ### area
+The following json must be added to the array when the area activation mode should be selected. For this mode an areas array should be presented and a geofence is created around these areas, the areas must have a name, an area, an id, a latitude and longitude as demonstrated bellow. Whenever the user jumps on of these fences it receives a notification requesting that an answer to the app's survey, this creates a sort of limit the survey's answers area wise. An implementation for this activation mode's handler is already provided in the activationHandler template.
 
 ```json
 {
