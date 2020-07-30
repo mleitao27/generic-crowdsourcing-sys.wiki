@@ -79,13 +79,29 @@ In each screen this state containing the language value will be used as a key fo
 ## Activation
 Activation is a notification mechanism, designed to warn the app user to answer the survey. The notifications can have different triggers, the activation modes should be chosen to better fit the app's purpose. These modes are selected by adding them to the **ActivationModes** array in the activationJSON file (**./mobile/extension/activationJSON.json**). The processing of the selected activation(s) must be implemented in the activationHandler (**./mobile/extension/activationHandler.js**) in this function the programmer must create an algorithm that takes as input the data from the json file and notifies the user at some point of the app's usage. The proposed activation modes, presented in the template are:
 
-**- null**
-```
+### null
+The following json must be added to the array when no activation mode should be selected.
+
+```json
 {
     "mode": "null"
 }
 ``` 
-- area:
+
+### area
+
+```json
+{
+    "mode": "area",
+    "areas": [{
+        "name": "area 1",
+        "area": "1234567890",
+        "id": "ID",
+        "long": "-9,2039890587",
+        "lat": "38,7086696107"
+    }, ...]   
+}
+```
 
 # Extension
 The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
