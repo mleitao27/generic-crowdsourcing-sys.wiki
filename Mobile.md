@@ -105,7 +105,7 @@ The following json must be added to the array when the area activation mode shou
 ```
 
 ### deltat
-The following json must be added to the array when the deltat activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+The following json must be added to the array when the deltat activation mode should be selected. In this activation mode the user should receive notifications in time intervals of **delta** seconds. No implementation for this activation mode's handler is provided in the activationHandler template.
 
 ```json
 {
@@ -115,7 +115,7 @@ The following json must be added to the array when the deltat activation mode sh
 ```
 
 ### activity
-The following json must be added to the array when the activity activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+The following json must be added to the array when the activity activation mode should be selected. In this activation mode the notifications should be associated to the **activity** that can take values, for example, from the [Google Fit](https://developers.google.com/fit/rest/v1/reference/activity-types) sensors and the notification should be received at the specified **timing**. No implementation for this activation mode's handler is provided in the activationHandler template.
 
 ```json
 {
