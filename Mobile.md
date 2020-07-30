@@ -149,6 +149,8 @@ The activatioHandler.js, as mentioned before, should contain a function that rec
 Object containing all the configuration variables essencial to the proper functioning of the system. There are some required fields in this js object, that are in the file template, more fields can be added if required. The **credentials** are the keys for the Google and Facebook OAuth athentication already provided, if another oauth method is added then the respective key should also be added, on the other hand, if the programmer does not want to use oauth authentications at all the credentials can be deleted or left blank. The **serverURL** field is mandatory and should contain the URL of the server to send the HTTP requests need to make the system work (see Server docs). The **languages** field, also required, should contain an array with all the languages in which the app will be available, if a certain language is in the array them it should have an entry in the dictionaryExtension (see dictionaryExtension.json section).
 
 ### dictionaryExtension.json
+The dictionaryExtension is a json file that handles the translation of the extension part of the app. All the text from the extension that has to be translated should have an entry in the dictionaryExtension for every language selected in the configuration language array.
+
 ### OAuthButtons.js
 ### ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
 
