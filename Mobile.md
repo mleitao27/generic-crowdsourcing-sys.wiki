@@ -104,6 +104,38 @@ The following json must be added to the array when the area activation mode shou
 }
 ```
 
+### deltat
+The following json must be added to the array when the deltat activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+
+```json
+{
+    "mode": "deltat",
+    "delta": "60"
+}
+```
+
+### activity
+The following json must be added to the array when the activity activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+
+```json
+{
+    "mode": "activity",
+    "activity": "running",
+    "timing": "end"  
+}
+```
+
+### time
+The following json must be added to the array when the time activation mode should be selected. No implementation for this activation mode's handler is provided in the activationHandler template.
+
+```json
+{
+    "mode": "time",
+    "start": "00:00:00",
+    "end": "24:00:00"   
+}
+```
+
 # Extension
 The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
 
