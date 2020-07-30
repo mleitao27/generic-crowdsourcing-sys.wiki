@@ -153,6 +153,7 @@ The dictionaryExtension is a json file that handles the translation of the exten
 
 ### OAuthButtons.js
 ### ProfileScreenExtension.js, ResultsScreenExtension.js and SurveyScreenExtension.js
+These files are provided in the template but they are empty, they must be used by the programmer to implement the corresponding screens (Profile, Survey and Results) where they will be rendered.
 
 ## Iteractions
 The main interactions that occur between the generic part of the system and the extension are demonstrated bellow. These interactions involve getting the server URL for all the HTTP requests made, the oauth credentials for the login with Google and Facebook, the screens' extension for the application specific screens and the handler and JSON for the notification activation mechanism.
