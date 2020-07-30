@@ -136,8 +136,6 @@ The following json must be added to the array when the time activation mode shou
 }
 ```
 
-Because some activation modes may require to use the task manager the handling of the activationJSON is made in the main app file (**./mobile/App.js**) before rendering the navigator containing the entire app.
-
 # Extension
 The extension(**./mobile/extension**) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The mobile extension template structure is the following:
 
@@ -145,7 +143,7 @@ The extension(**./mobile/extension**) folder is the part of the system dedicated
 
 ## Files
 ### activationHandler.js and activationJSON.json
-The activatioHandler.js as mentioned before should contain a function that receives the activation mode from the JSON file.
+The activatioHandler.js, as mentioned before, should contain a function that receives the activation mode from the JSON file and activates the notifications accordingly. This file, present in the template, already contains the implementation for the area activation mode, that consists in activating a geofencing service (**startGeofencingAsync()**) made available by [Expo Location](https://docs.expo.io/versions/latest/sdk/location/). This service runs a function registered with [Expo Task Manager](https://docs.expo.io/versions/latest/sdk/task-manager/) every time the user location matches one of the areas selected. The activationJSON.json is a json file that must contain all the activation modes that the programmer wishes to use in the application. All the modes selected in the json file must have a handle implementation in the activationHandle file, otherwise nothing will happen. Because some activation modes may require to use the task manager the handling of the activationJSON is made in the main app file (**./mobile/App.js**) before rendering the navigator containing the entire app.
 
 ### config.js
 ### dictionaryExtension.json
