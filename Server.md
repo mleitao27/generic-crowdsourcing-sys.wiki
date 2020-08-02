@@ -2,7 +2,7 @@
 # Installation
 # Features
 ## Routes
-The server provides group of endpoints organized as shown bellow. The endpoint where divided into routes, each one dedicated to one part of the system and its functionalities. Being this a generic crowdsourcing system, extensibility is offered to endpoints directly related to the surveys and their answers, give to the programmer, freedom to make the most out of the system. The provided endpoints take in consideration a wide range of features that are possible to implement in this types of systems, if you find the need to add some endpoint please send the endpoint a long with a small description of its purpose to the system (contributors)[https://github.com/mleitao27/generic-crowdsourcing-sys].
+The server provides group of endpoints organized as shown bellow. The endpoint where divided into routes, each one dedicated to one part of the system and its functionalities. Being this a generic crowdsourcing system, extensibility is offered to endpoints directly related to the surveys and their answers, give to the programmer, freedom to make the most out of the system. The provided endpoints take in consideration a wide range of features that are possible to implement in this types of systems, if you find the need to add some endpoint please send the endpoint a long with a small description of its purpose to the system (contributors)[https://github.com/mleitao27/generic-crowdsourcing-sys]. Here are the provided endpoints and the suggested usage for each one, because many have to be implemented by the programmer their purpose may change according to the system designer's will.
 
 ### oauth
 #### 'api/oauth/login'
