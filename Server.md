@@ -13,17 +13,25 @@ Handles registration with oauth authentication (from extension but implemented i
 
 ### profile
 #### 'api/profile/'
+(from extension, not yet implemented).
 #### 'api/profile/requestEdit'
+(from extension, not yet implemented).
 #### 'api/profile/edit'
+(from extension, not yet implemented).
 
 ### researcher
 #### 'api/researcher/getData'
+(from extension, not yet implemented).
 #### 'api/researcher/editData'
+(from extension, not yet implemented).
 #### 'api/researcher/removeData'
+(from extension, not yet implemented).
 #### 'api/researcher/validateData'
+(from extension, not yet implemented).
 
 ### results
 #### 'api/results/'
+(from extension, not yet implemented).
 
 ### surveys
 #### 'api/surveys/'
@@ -32,14 +40,21 @@ Handles registration with oauth authentication (from extension but implemented i
 #### 'api/surveys/answerImage'
 #### 'api/surveys/feedback'
 #### 'api/surveys/getMarkers'
+(from extension, not yet implemented).
 
 ### users
 #### 'api/users/'
+(already implemented).
 #### 'api/users/register'
+(already implemented).
 #### 'api/users/login'
+(already implemented).
 #### 'api/users/logout'
+(already implemented).
 #### 'api/users/changeType'
+(already implemented).
 #### 'api/users/remove'
+(already implemented).
 
 ## Cache
 A cache is used to manage the users logged to the system. The [memcached-promisify](https://www.npmjs.com/package/memcached-promisify) npm package was used to handle cache operations and an interface was built on top of it to facilitate the cache usage, this interface can be found in the server's cache module (**./server/modules/cache.js**). When a user logs into the system its e-mail is stored in cache associated to a timeout, defined in the configuration file by the programmer, using the **set()** method. Every time the user executes an action that requires it to make an HTTP request it sends over its e-mail as part of the request over to the server that them checks if the user is registered in the cache and if its credentials have not timed out yet. If the user is still registered the logic of the endpoint associated with the request is executed and the client receives the expect answer from the server, if the user is not register, a **401 Unauthorized** error code is sent to the client as the request's answer.
