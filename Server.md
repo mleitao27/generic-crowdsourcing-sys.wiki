@@ -6,7 +6,10 @@ The server provides group of endpoints organized as shown bellow. The endpoint w
 
 ### oauth
 #### "api/oauth/login"
+Handles login with oauth authentication (From extension but implemented in the template).
+
 #### "api/oauth/register"
+Handles registration with oauth authentication (From extension but implemented in the template).
 
 ### profile
 #### 'api/profile/'
