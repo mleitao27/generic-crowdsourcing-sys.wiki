@@ -13,25 +13,25 @@ Handles registration with oauth authentication (from extension but implemented i
 
 ### profile
 #### 'api/profile/'
-(from extension, not yet implemented).
+Get profile information of a certain user from the database (from extension, not yet implemented).
 #### 'api/profile/requestEdit'
-(from extension, not yet implemented).
+Gets form used to edit user profile (from extension, not yet implemented).
 #### 'api/profile/edit'
-(from extension, not yet implemented).
+Send edit profile form, already filled, to update the database (from extension, not yet implemented).
 
 ### researcher
 #### 'api/researcher/getData'
-(from extension, not yet implemented).
+Gets some data to be displayed in the researcher's console in the web client (from extension, not yet implemented).
 #### 'api/researcher/editData'
-(from extension, not yet implemented).
+Edit some system data from the researcher's console (from extension, not yet implemented).
 #### 'api/researcher/removeData'
-(from extension, not yet implemented).
+Deletes data from the researcher's console (from extension, not yet implemented).
 #### 'api/researcher/validateData'
-(from extension, not yet implemented).
+Validates data from the researcher's console (from extension, not yet implemented).
 
 ### results
 #### 'api/results/'
-(from extension, not yet implemented).
+Gets results containing users survey answers (from extension, not yet implemented).
 
 ### surveys
 #### 'api/surveys/'
