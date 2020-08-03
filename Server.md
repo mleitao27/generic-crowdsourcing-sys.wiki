@@ -1,6 +1,6 @@
 # Description
 # Installation
-In the installation section is explained how a programmer can download and intall the server part of the system in order to start extending the system and creating a new crowdsourcing application.
+In the installation section is explained how a programmer can download and intall the **server** part of the system in order to start extending the system and creating a new crowdsourcing application.
 
 1 - Download [NodeJS](https://nodejs.org/en/)
 
