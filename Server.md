@@ -101,6 +101,18 @@ During the developement of the mobile application a difficulty in using dynamica
 # Extension
 ![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension.PNG)
 ## Files
-### diffFeedback folder
-### diffFeedbackArray.js
+### feedback folder
+#### diffFeedback1.js, diffFeedback2.js and diffFeedback3.js
+#### diffFeedbackArray.js
 ### public folder
+### config.js
+### dbExtension.js
+### feedbackExtension.js
+### oauthExtension.js
+### profileExtension.js
+### researcherExtension.js
+### resultsExtension.js
+### surveys folder
+#### survey1.json
+#### surveyArray.js
+### feedbackExtension.js
