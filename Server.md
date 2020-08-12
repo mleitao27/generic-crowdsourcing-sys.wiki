@@ -116,4 +116,5 @@ During the developement of the mobile application a difficulty in using dynamica
 ### researcherExtension.js
 ### resultsExtension.js
 ### surveysExtension.js
+## Interactions
 ![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension_usage.png)
