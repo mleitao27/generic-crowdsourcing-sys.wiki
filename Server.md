@@ -66,12 +66,22 @@ Gets results containing users survey answers (from extension, not yet implemente
 
 ### surveys
 #### POST 'api/surveys/'
+Get a survey (from extension, not yet implemented).
+
 #### POST 'api/surveys/submit'
+Submit a new survey to the server (from extension, not yet implemented).
+
 #### POST 'api/surveys/answer'
+Submit survey answer (from extension, not yet implemented).
+
 #### POST 'api/surveys/answerImage'
+Submit image as (part of) survey answer (from extension, not yet implemented).
+
 #### POST 'api/surveys/feedback'
+Get feedback of an answer (from extension, not yet implemented).
+
 #### POST 'api/surveys/getMarkers'
-(from extension, not yet implemented).
+Get info to help answer survey (from extension, not yet implemented).
 
 ### users
 #### POST 'api/users/'
