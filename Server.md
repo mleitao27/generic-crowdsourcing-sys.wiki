@@ -105,6 +105,9 @@ During the developement of the mobile application a difficulty in using dynamica
 #### diffFeedback1.js, diffFeedback2.js and diffFeedback3.js
 #### diffFeedbackArray.js
 ### public folder
+### surveys folder
+#### survey1.json, survey2.json and survey3.json
+#### surveyArray.js
 ### config.js
 ### dbExtension.js
 ### feedbackExtension.js
@@ -112,7 +115,4 @@ During the developement of the mobile application a difficulty in using dynamica
 ### profileExtension.js
 ### researcherExtension.js
 ### resultsExtension.js
-### surveys folder
-#### survey1.json
-#### surveyArray.js
-### feedbackExtension.js
+### surveysExtension.js
