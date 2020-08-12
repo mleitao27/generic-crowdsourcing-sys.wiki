@@ -108,6 +108,10 @@ The system database was built using MongoDB (see [Database docs](https://github.
 ## Public Resource Folder
 During the developement of the mobile application a difficulty in using dynamically selected images was noticed. Static resource images can not be loaded in this manner in the mobile app, the only way of doing so is using images posted online through their URL. To fill this gap there was made available in the server a public folder (**./server/extension/public**) where the programmer can make available all the resources needed in the mobile application, these resources are available through the following URL: **https://<SERVER_URL>/public**.
 
+## Dynamic surveys
+
+## Feedback modules
+
 # Extension
 ![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension.PNG)
 ## Files
