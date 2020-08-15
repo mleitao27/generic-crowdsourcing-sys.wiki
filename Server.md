@@ -115,7 +115,10 @@ The survey content may change depending on a variety of factors such as user inh
 Similarly to the [Dynamic surveys](#dynamic-surveys), the Feedback modules is a mechanism provided in the extension template that gives the system some extra feature to allow the construction of more complex crowdsourcing systems. Some answers to a survey may be subject to additional processing before being able to give the user any feedback, because this may take some time to be finished this feature provides an easy way to handle that processing and its respective feedback. In the feedback folder (**./server/extension/feedback**) must be provided all the necessary feedback modules containing all the processing logic and feedback mechanisms, these modules must them bundled in the diffFeedbackArray and called whenever an aswer is submitted.
 
 # Extension
+The extension(./mobile/extension) folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed. The server extension template structure is the following:
+
 ![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension.PNG)
+
 ## Files
 ### feedback folder
 #### diffFeedback1.js, diffFeedback2.js and diffFeedback3.js
