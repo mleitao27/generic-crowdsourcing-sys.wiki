@@ -109,7 +109,7 @@ The system database was built using MongoDB (see [Database docs](https://github.
 During the developement of the mobile application a difficulty in using dynamically selected images was noticed. Static resource images can not be loaded in this manner in the mobile app, the only way of doing so is using images posted online through their URL. To fill this gap there was made available in the server a public folder (**./server/extension/public**) where the programmer can make available all the resources needed in the mobile application, these resources are available through the following URL: **https://<SERVER_URL>/public**.
 
 ## Dynamic surveys
-The survey content may change depending on a variety of factors such as user inherent characteristics or even the system's state. To fulfill that need the extension template has a survey array which allows the programmer to easily server to the user multiple surveys created by the researcher. This mechanism consist of a folder in the extension (**./server/extension/surveys**) that contain all the JSON files of the used surveys and also an array that groups all these surveys. This array can be modified into an object to better accommodate the programmer's needs. The array can be used in the surveysExtension to easily access a specific survey, here the programmer must implement an algorithm that uses the user or system's characteristics to delivery the correct survey from the array/object.
+The survey content may change depending on a variety of factors such as user inherent characteristics or even the system's state. To fulfill that need the extension template has a survey array which allows the programmer to easily server to the user multiple surveys created by the researcher. This mechanism consist of a folder in the extension (**./server/extension/surveys**) that contain all the JSON files of the used surveys and also an array that groups all these surveys. This array can be modified into an object to better accommodate the programmer's needs. The array can be used in the surveysExtension to easily access a specific survey, here the programmer must implement an algorithm that uses the user or system's characteristics to delivery the correct survey from the array/object. To implement the surveys in the mobile application was used the [react-native-json-forms](https://www.npmjs.com/package/react-native-json-forms) tool.
 
 ## Feedback modules
 Similarly to the [Dynamic surveys](#dynamic-surveys), the Feedback modules is a mechanism provided in the extension template that gives the system some extra feature to allow the construction of more complex crowdsourcing systems. Some answers to a survey may be subject to additional processing before being able to give the user any feedback, because this may take some time to be finished this feature provides an easy way to handle that processing and its respective feedback. In the feedback folder (**./server/extension/feedback**) must be provided all the necessary differenciated feedback modules containing all the processing logic and feedback mechanisms, these modules must them bundled in the diffFeedbackArray and called whenever an aswer is submitted.
@@ -125,7 +125,7 @@ The extension (./server/extension) folder is the part of the system dedicated to
 This folder as mentioned in the [Feedback modules](#feedback-modules) section contains the files responsible for implementing the differenciated feedback feature that allows the system to process each survey answer and return the appropriate feedback.
 
 #### diffFeedback1.js, diffFeedback2.js and diffFeedback3.js
-These 3 files are dummy files created just to populate the [diffFeedbackArray](#diffFeedbackArrayjs). When implement this feature these files must contain processing modules with the necessary logic to draw the wanted conclusions from the given answer. The modules must also contain a way to give feedback to the user after concluding the handling of the answer data and will b invoked by the [diffFeedbackArray](#diffFeedbackArrayjs).
+These 3 files are dummy files created just to populate the [diffFeedbackArray](#diffFeedbackArrayjs). When implementing this feature these files must contain processing modules with the necessary logic to draw the wanted conclusions from the given answer. The modules must also contain a way to give feedback to the user after concluding the handling of the answer data and will b invoked by the [diffFeedbackArray](#diffFeedbackArrayjs).
 
 #### diffFeedbackArray.js
 The diffFeedbackArray.js is an array that will import all the differenciated feedback modules and then exports them in an array. Each array position must contain an object with a **name** fields used to identify the module and a **module** field with the callback functionfor that type of differenciated feedback. This array will then be iterated in the [feedbackExtension](#feedbackExtensionjs) in the **diffFeedback()** function called from the [surveysExtension](#surveysExtensionjs) in the **proccessAnswer()**.
@@ -134,16 +134,31 @@ The diffFeedbackArray.js is an array that will import all the differenciated fee
 As mentioned in the [Public Resource Folder](#public-resource-folder) this is the folder that should hold all the file destined to be available online for any of the system's clients.
 
 ### surveys folder
+This folder as mentioned in the [Dynamic surveys](#dynamic-surveys) section contains the files responsible for implementing the dynamic survey serving feature that allows the system to send to the user different survey according to some state.
+
 #### survey1.json, survey2.json and survey3.json
+These 3 files are dummy files created just to populate the [surveyArray](#surveyArrayjs). When implementing this feature these files must contain the surveys, in this case because of the forms display tool used on the mobile application side the surveys are presented in JSON format. The content of these files should vary depending on the tool used to display the forms and the survey itself.
+
 #### surveyArray.js
+Equivalently to the [diffFeedbackArray](#diffFeedbackArrayjs) the surveyArray is an array that imports all the wanted surveys and that will be accessed in the [surveysExtension](#surveysExtensionjs) but this time in the **getSurvey()** function to send to the user the appropriate survey.
+
 ### config.js
 ### dbExtension.js
 ### feedbackExtension.js
 ### oauthExtension.js
+Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+
 ### profileExtension.js
+Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+
 ### researcherExtension.js
+Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+
 ### resultsExtension.js
+Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+
 ### surveysExtension.js
+The surveysExtensio.js file contains all the functions that extend the surveys endpoints. The **getSurvey()** function should be used to send to the client the survey to be presented in the app, the **getInfo()** function is used to fetch from the database some data that might be useful for the user before answering a survey, the **processAnswer()** method as indicated by the name should be used to process the user's answer, for example, by storing it in the database and send some feedback, the implementation of **processImage()** should allow the server to receive and process an image as a survey answer, the **returnFeedback()** helps the client to check if the feedback of a given answer is ready (great for feedback that is depends on some time-consuming processing) and finally the **submitForm()** assists the implementation of the feature that allow researchers to submit and updated the surveys "on the fly". Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
 
 ## Interactions
 The integration of the server extension with the server's generic code is pictured below. The server offers the clients many endpoints created to allow the implementation of the maximum number of features useful for a crowdsourcing system but because the from system to system these features may change or some not even be implemented, the logic beyond each endpoint must be implement by the programmer in the extension. So, each endpoint invokes a method from the extension.
