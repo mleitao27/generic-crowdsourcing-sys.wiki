@@ -109,6 +109,7 @@ The system database was built using MongoDB (see [Database docs](https://github.
 During the developement of the mobile application a difficulty in using dynamically selected images was noticed. Static resource images can not be loaded in this manner in the mobile app, the only way of doing so is using images posted online through their URL. To fill this gap there was made available in the server a public folder (**./server/extension/public**) where the programmer can make available all the resources needed in the mobile application, these resources are available through the following URL: **https://<SERVER_URL>/public**.
 
 ## Dynamic surveys
+The survey content may change depending on a variety of factors such as user inherent characteristics or even the system's state. To fulfill that need the extension template has a survey array which allows the programmer to easily server to the user multiple surveys created by the researcher. This mechanism consist of a folder in the extension (**./server/extension/surveys**) that contain all the JSON files of the used surveys and also an array that groups all these surveys. This array can be modified into an object to better accommodate the programmer's needs. The array can be used in the surveysExtension to easily access a specific survey, here the programmer must implement an algorithm that uses the user or system's characteristics to delivery the correct survey from the array/object.
 
 ## Feedback modules
 
