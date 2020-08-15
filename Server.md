@@ -128,7 +128,7 @@ This folder as mentioned in the [Feedback modules](#feedback-modules) section co
 These 3 files are dummy files created just to populate the [diffFeedbackArray](#diffFeedbackArrayjs). When implement this feature these files must contain processing modules with the necessary logic to draw the wanted conclusions from the given answer. The modules must also contain a way to give feedback to the user after concluding the handling of the answer data and will b invoked by the [diffFeedbackArray](#diffFeedbackArrayjs).
 
 #### diffFeedbackArray.js
-The diffFeedbackArray.js is an array that will import all the differenciated feedback modules and then exports them in an array. Each array position must contain an object with a **name** fields used to identify the module and a **module** field with the callback functionfor that type of differenciated feedback. This array will then be iterated in the [feedbackExtension](#feedbackExtensionjs) (**./server/extension/feedbackExtension.js**) in the **diffFeedback()** function called from the [surveyExtension](#surveyExtensionjs) (**./server/extension/surveyExtension.js**)
+The diffFeedbackArray.js is an array that will import all the differenciated feedback modules and then exports them in an array. Each array position must contain an object with a **name** fields used to identify the module and a **module** field with the callback functionfor that type of differenciated feedback. This array will then be iterated in the [feedbackExtension](#feedbackExtensionjs) (**./server/extension/feedbackExtension.js**) in the **diffFeedback()** function called from the [surveysExtension](#surveysExtensionjs) (**./server/extension/surveysExtension.js**)
 
 ### public folder
 ### surveys folder
