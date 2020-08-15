@@ -125,6 +125,8 @@ The extension (./server/extension) folder is the part of the system dedicated to
 This folder as mentioned in the [Feedback modules](#feedback-modules) section contains the files responsible for implementing the differenciated feedback feature that allows the system to process each survey answer and return the appropriate feedback.
 
 #### diffFeedback1.js, diffFeedback2.js and diffFeedback3.js
+These 3 files are dummy files created just to populate the [diffFeedbackArray](#diffFeedbackArrayjs). When implement this feature these files must contain processing modules with the necessary logic to draw the wanted conclusions from the given answer. The modules must also contain a way to give feedback to the user after concluding the handling of the answer data.
+
 #### diffFeedbackArray.js
 ### public folder
 ### surveys folder
