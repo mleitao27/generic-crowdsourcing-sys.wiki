@@ -143,13 +143,19 @@ These 3 files are dummy files created just to populate the [surveyArray](#survey
 Equivalently to the [diffFeedbackArray](#diffFeedbackArrayjs) the surveyArray is an array that imports all the wanted surveys and that will be accessed in the [surveysExtension](#surveysExtensionjs) but this time in the **getSurvey()** function to send to the user the appropriate survey.
 
 ### config.js
+Object containing all the configuration variables essencial to the proper functioning of the system. There are some required fields in this js object, that are in the file template, more fields can be added if required. The **admin** is an array containing objects with the credentials that system administrators should use to login and have access to the administration console. The **userTimeout** is the value in seconds during which a user stays logged in the cache.
+
 ### dbExtension.js
+The dbExtension file contains function to handle extension specific interaction with the database. In the provide template are present the **storeAnswer()** function responsible for storing the answer data in the database and also the **storeSurvey()** function that was designed to allow researchers to update and store a new survey in the db whenever they want.
+
 ### feedbackExtension.js
+This file is responsible to implement the feedback mechanisms both immediate and differenciated throught the **immediateFeedback()** and **diffFeedback()** functions.
+
 ### oauthExtension.js
-Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+The oauthExtension.js file contains all the functions that extend the oauth endpoints. The **registerHandler()** and **loginHandler()** as the names suggest handle user registration and login for the different thrid party platforms being used for authentication. Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
 
 ### profileExtension.js
-Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
+The profileExtension.js file contains all the functions that extend the profile endpoints. The **getProfile()** function retrieves the user's profile information from the database, the **editProfileRequest()** sends to the user a form o edit its profile while the **editProfile()** submits the actual updates done to the profile info. Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
 
 ### researcherExtension.js
 The researcherExtension.js file contains all the functions that extend the researcher endpoints. The researcher console can display, edit, remove and validate data from the database all this can be achieved through the endpoints that call, respectively, the **getData()**, **editData()**, **removeData()** and **validateData()** methods. Because this file is must be implemented by the developer the purpose of these functions may change, the previous descriptions are merely suggestions.
