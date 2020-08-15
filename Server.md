@@ -132,5 +132,8 @@ Similarly to the [Dynamic surveys](#dynamic-surveys), the Feedback modules is a 
 ### researcherExtension.js
 ### resultsExtension.js
 ### surveysExtension.js
+
 ## Interactions
+The integration of the server extension with the server's generic code is pictured below. The server offers the clients many endpoints created to allow the implementation of the maximum number of features useful for a crowdsourcing system but because the from system to system these features may change or some not even be implemented, the logic beyond each endpoint must be implement by the programmer in the extension. So, each endpoint invokes a method from the extension.
+
 ![server extension](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/server_extension_usage.png)
