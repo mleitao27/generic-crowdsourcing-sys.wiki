@@ -37,65 +37,84 @@ The server provides group of endpoints organized as shown bellow. The endpoint w
 
 ### oauth
 #### POST 'api/oauth/login'
-Handles login with oauth authentication (from extension but implemented in the template).
+Handles login with oauth authentication (from extension but implemented in the template). Calls loginHandler(req, res) function from the oauthExtension file.
 
 #### POST 'api/oauth/register'
-Handles registration with oauth authentication (from extension but implemented in the template).
+Handles registration with oauth authentication (from extension but implemented in the template). Calls registerHandler(req, res) function from the oauthExtension file.
+
 
 ### profile
 #### POST 'api/profile/'
-Get profile information of a certain user from the database (from extension, not yet implemented).
-#### POST 'api/profile/requestEdit'
-Gets form used to edit user profile (from extension, not yet implemented).
+Get profile information of a certain user from the database (from extension, not yet implemented). Calls getProfile(req, res) function from the profileExtension file.
+
+#### POST 'api/profile/editRequest'
+Gets form used to edit user profile (from extension, not yet implemented). Calls editProfileRequest(req, res) function from the profileExtension file.
+
 #### POST 'api/profile/edit'
-Send edit profile form, already filled, to update the database (from extension, not yet implemented).
+Send edit profile form, already filled, to update the database (from extension, not yet implemented). Calls editProfile(req, res) function from the profileExtension file.
+
+#### POST 'api/profile/editRanking'
+Edits user ranking can be called in different occasions or not at all depending on the app implementation. Calls editRanking(req, res) function from the profileExtension file.
+
 
 ### researcher
 #### POST 'api/researcher/getData'
-Gets some data to be displayed in the researcher's console in the web client (from extension, not yet implemented).
+Gets some data to be displayed in the researcher's console in the web client. Calls getData(req, res) function from the researcherExtension file.
+
 #### POST 'api/researcher/editData'
-Edit some system data from the researcher's console (from extension, not yet implemented).
+Edit some system data from the researcher's console. Calls editData(req, res) function from the researcherExtension file.
+
 #### POST 'api/researcher/removeData'
-Deletes data from the researcher's console (from extension, not yet implemented).
+Deletes data from the researcher's console. Calls removeData(req, res) function from the researcherExtension file.
+
 #### POST 'api/researcher/validateData'
-Validates data from the researcher's console (from extension, not yet implemented).
+Validates data from the researcher's console. Calls validateData(req, res) function from the researcherExtension file.
+
 
 ### results
 #### POST 'api/results/'
-Gets results containing users survey answers (from extension, not yet implemented).
+Gets results containing users survey answers. Calls getResults(req, res) function from the resultsExtension file.
+
 
 ### surveys
 #### POST 'api/surveys/'
-Get a survey (from extension, not yet implemented).
+Gets a survey. Calls dynamicSurvey(req, res) and staticSurvey(req, res) functions from the surveyExtension file.
 
 #### POST 'api/surveys/submit'
-Submit a new survey to the server (from extension, not yet implemented).
+Submit a new survey to the server. Calls submitSurvey(req, res) functions from the surveyExtension file.
 
 #### POST 'api/surveys/answer'
-Submit survey answer (from extension, not yet implemented).
+Submit survey answer. Calls processAnswer(req, res) functions from the surveyExtension file.
 
 #### POST 'api/surveys/answerImage'
-Submit image as (part of) survey answer (from extension, not yet implemented).
+Submit image as (part of) survey answer. Calls processImage(req, res) functions from the surveyExtension file.
 
 #### POST 'api/surveys/feedback'
-Get feedback of an answer (from extension, not yet implemented).
+Get feedback of an answer.  Calls immediate(req, res) and differenciated(req, res) functions from the feedback module file.
 
-#### POST 'api/surveys/getMarkers'
-Get info to help answer survey (from extension, not yet implemented).
+#### POST 'api/surveys/getInfo'
+Get info to help answer survey. Calls getInfo(req, res) functions from the surveyExtension file.
+
 
 ### users
 #### POST 'api/users/'
 Gets all users registerd in the system (already implemented). The request body must contain the **adminEmail** to check if the user making the request (usually the admin) is logged in the cache.
+
 #### POST 'api/users/register'
 Register new users in the system (already implemented). The request body must contain the **name**, **password**, **email** and **type** (normal or researcher) of the new user to be registered in the system.
+
 #### POST 'api/users/login'
 Logins user in the system (already implemented). The request body must contain the **email** and **password** of the user logging into the system.
+
 #### POST 'api/users/logout'
 Logs user out of the system (already implemented). The request body must contain the **email** of the user logging out of the system.
+
 #### POST 'api/users/changeType'
 Allows admin to change user type between normal and researcher (already implemented). The request body must contain the **adminEmail** in order to check if the admin is logged in the system but also the **email** of the user whose type is being changed and the new **type** is being changed into.
+
 #### POST 'api/users/remove'
 Allows admin to remove user from the system (already implemented). The request body must contain the **adminEmail** and **adminPassword** to validade the admin identity in such an important decision and also the **emailDelete** which is the email of the user being deleted from the system.
+
 
 ## Cache
 A cache is used to manage the users logged to the system. The [memcached-promisify](https://www.npmjs.com/package/memcached-promisify) npm package was used to handle cache operations and an interface was built on top of it to facilitate the cache usage, this interface can be found in the server's cache module (**./server/modules/cache.js**). When a user logs into the system its e-mail is stored in cache associated to a timeout, defined in the configuration file by the programmer, using the **set()** method. Every time the user executes an action that requires it to make an HTTP request it sends over its e-mail as part of the request over to the server that them checks if the user is registered in the cache and if its credentials have not timed out yet. If the user is still registered the logic of the endpoint associated with the request is executed and the client receives the expect answer from the server, if the user is not register, a **401 Unauthorized** error code is sent to the client as the request's answer.
