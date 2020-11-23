@@ -9,19 +9,14 @@ In the installation section is explained how a programmer can download and intal
 
 1 - Download [NodeJS](https://nodejs.org/en/)
 
-2 - Get the command line tool
-```
-$ npm install expo-cli --global
-```
-
-3 - Clone repo
+2 - Clone repo
 ```
 $ git clone https://github.com/mleitao27/generic-crowdsourcing-sys.git
 ```
 
-4 - Enter the mobile directory
+4 - Enter the client directory
 ```
-$ cd generic-crowdsourcing-sys/mobile
+$ cd generic-crowdsourcing-sys/client
 ```
 
 5 - Install dependencies
@@ -29,12 +24,17 @@ $ cd generic-crowdsourcing-sys/mobile
 $ npm install
 ```
 
-6 - Run expo
+6 - Run web app
 ```
-$ expo start
+$ npm start
 ```
 
 7 - Extend the system, creating your own app!
+
+8- When you’re ready to deploy to production run:
+```
+$ npm run build
+```
 
 
 # Usage
