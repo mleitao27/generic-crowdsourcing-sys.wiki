@@ -38,7 +38,7 @@ $ npm run build
 
 # Features
 ## Pages and Navigation
-There are several pages in the web application and the navigation between screen was developed using [React Router Dom](https://reactrouter.com/web).A dynamic, client-side routing, that allows to build single-page web application with navigation without the page refreshing as the user navigates. React Router uses component structure to call components, displaying appropriate information. Using **<Link>** functions will navigate the user to the page set parameter, changing the the URL without the page reloading. There is also a navigation bar present in every page, the **Header(./client/src/components/layout/Header.js)**, that allows user to navigate between pages with the method described previously. The routing of the web application pages happens with 2 props: *isLogged*, that tells the login user state, and *userType*, that tells the user type (normal, researcher or administrator).
+There are several pages in the web application and the navigation between screen was developed using [React Router Dom](https://reactrouter.com/web). A dynamic, client-side routing, that allows to build single-page web application with navigation without the page refreshing as the user navigates. React Router uses component structure to call components, displaying appropriate information. Using **<Link>** functions will navigate the user to the page set parameter, changing the the URL without the page reloading. There is also a navigation bar present in every page, the **Header(./client/src/components/layout/Header.js)**, that allows user to navigate between pages with the method described previously. The routing of the web application pages happens with 2 props: *isLogged*, that tells the login user state, and *userType*, that tells the user type (normal, researcher or administrator).
 
 ### LandingPage (./client/src/pages/LandingPage.js)
 The LandingPage consists of the first page that the user sees when enters the web application. The Header is presented at the top, consisting on a navigation bar with clickable options, that allows the user to go to the RegisterPage or the LoginPage.
@@ -48,3 +48,9 @@ This page, accessible throught the LandingPage navigation bar, allows a new user
 
 ### LoginPage (./client/src/pages/LoginPage.js)
 This page, accessible throught the LandingPage navigation bar, allows a user to login in the system through the login survey found in this page. It requires a **email and password** input fields for the login or an OAuth Buttons, allowing the user to login with third-party apps like Facebook or Google. After login, according to the the **userType** props: researcher or administrator,  the user is redirected to **ResearcherPage** or **AdminPage** respectively or, in case of a "normal" user, it goes back to the **LandingPage**, maintaining in any case the **isLogged** props **true**.
+
+### ResearcherPage (./client/src/pages/ResearcherPage.js)
+This page, accessible throught the LandingPage navigation bar, allows a new user to register in the system through the register survey found in this page. It requires a **name, email and password** input fields for the registration or an OAuth Buttons, allowing the user to register with third-party apps like Facebook or Google.
+
+### AdminPage (./client/src/pages/AdminPage.js)
+This page, accessible throught the LandingPage navigation bar, allows a new user to register in the system through the register survey found in this page. It requires a **name, email and password** input fields for the registration or an OAuth Buttons, allowing the user to register with third-party apps like Facebook or Google.
