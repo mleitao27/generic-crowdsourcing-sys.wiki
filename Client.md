@@ -38,3 +38,28 @@ $ npm run build
 
 
 # Usage
+
+
+# Features
+## Screens and Navigation
+There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument. The application default screens are described below as it is the flow between them.
+
+![mobile screens](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_screens.PNG)
+
+### MainScreen (./mobile/screens/MainScreen.js)
+The MainScreen consists of the first screen that the user sees when enters the app. There is presented the login form. From this screen the user can navigate to the MenuScreen if the login is completed or the RegisterScreen if the appropriate button is pressed. The navigation to the MenuScreen is made my simply rendering the MenuScreen component over the entire content of the MainScreen  while to go to the RegisterScreen the **navigate()** method is used.
+
+<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/main_screen.jpg" width="250">
+
+### MenuScreen (./mobile/screens/MenuScreen.js)
+The MenuScreen is arrived at after the user succefully logging in and from there is possible to visit the ProfileScreen, ResultsScreen and SurveyScreen using the appropriate buttons and also to go back to the login form in the MainScreen throught the Logout button. As indicated by its name this screen functionality is to serve as a menu from where is possible to go to all the app's functionality screens mention before and so its content consists of four buttons to possibilitate this navigation. The navigation to the ProfileScreen, ResultsScreen and SurveyScreen is made using the **navigate()** method again while when logging the user out of the system triggers the unmount of the MenuScreen from the MainScreen component, rendering its original content, the login form.
+
+<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/menu_screen.jpg" width="250">
+
+### RegisterScreen (./mobile/screens/RegisterScreen.js)
+The RegisterScreen allows a new user to register him or herself in the system through the register survey found in this screen. This screen is accessible throught the login screen and allows to navigate to that same screen by filling the register form or by hitting the back button.
+
+<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/register_screen.jpg" width="250">
+
+### ProfileScreen, ResultsScreen and SurveyScreen
+The ProfileScreen (**./mobile/screens/ProfileScreen.js**), ResultsScreen (**./mobile/screens/ResultsScreen.js**) and SurveyScreen (**./mobile/screens/SurveyScreen.js**) are screens available in the generic system but that must be developed in the system extension in order to better fit the systems specifications. These screens available from the MenuScreen simply render the ProfileScreenExtension (**./mobile/extension/ProfileScreenExtension.js**), ResultsScreenExtension (**./mobile/extension/ResultsScreenExtension.js**) and SurveyScreenExtension (**./mobile/extension/SurveyScreenExtension .js**) components that should be present in the mobile extension (see [Extension](#Extension) section) and should contain application specific features in order to make the application meet the researcher's needs.
