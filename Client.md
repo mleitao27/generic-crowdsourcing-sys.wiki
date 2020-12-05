@@ -36,20 +36,19 @@ $ npm start
 $ npm run build
 ```
 
-
-# Usage
-
-
 # Features
-## Screens and Navigation
-There are several screens in the application and the navigation between screen was developed using [React Navigation](https://reactnavigation.org/). In the main file (**./mobile/App.js**) rendered a navigator, in this case, a stack navigator from **./mobile/navigation/MainNavigator.js** which works stacking screen on top of each other as the user visits them. The stack navigator give to the routes it defines a navigation prop, this prop allows to navigate to different screens through methods as **push()**, **pop()**, **navigate()** and using this last method is to pass parameters between screens through the **params** field of the object that the method receives as argument. The application default screens are described below as it is the flow between them.
+## Pages and Navigation
+There are several pages in the web application and the navigation between screen was developed using [React Router Dom](https://reactrouter.com/web).A dynamic, client-side routing, that allows to build single-page web application with navigation without the page refreshing as the user navigates. React Router uses component structure to call components, displaying appropriate information. Using **<Link>** functions will navigate the user to the page set parameter, changing the the URL without the page reloading. There is also a navigation bar present in every page, the **Header(./client/src/components/layout/Header.js)**, that allows user to navigate between pages with the method described previously.
 
-![mobile screens](https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/mobile_screens.PNG)
+### LandingPage (./client/src/pages/LandingPage.js)
+The LandingPage consists of the first page that the user sees when enters the web application. The Header is presented at the top, consisting on a navigation bar with clickable options, that allows the user to go to the RegisterPage or the LoginPage.
 
-### MainScreen (./mobile/screens/MainScreen.js)
-The MainScreen consists of the first screen that the user sees when enters the app. There is presented the login form. From this screen the user can navigate to the MenuScreen if the login is completed or the RegisterScreen if the appropriate button is pressed. The navigation to the MenuScreen is made my simply rendering the MenuScreen component over the entire content of the MainScreen  while to go to the RegisterScreen the **navigate()** method is used.
+### RegisterPage (./client/src/pages/RegisterPage.js)
+This page, accessible throught the LandingPage navigation bar, allows a new user to register in the system through the register survey found in this page. It requires a **name, email and password** input fields for the registration or an OAuth Buttons, allowing the user to register with third-party apps like Facebook or Google.
 
-<img src="https://github.com/mleitao27/generic-crowdsourcing-sys/blob/master/docs/main_screen.jpg" width="250">
+### LoginPage (./client/src/pages/LoginPage.js)
+This page, accessible throught the LandingPage navigation bar, allows a user to login in the system through the login survey found in this page. It requires a **email and password** input fields for the login or an OAuth Buttons, allowing the user to login with third-party apps like Facebook or Google.
+
 
 ### MenuScreen (./mobile/screens/MenuScreen.js)
 The MenuScreen is arrived at after the user succefully logging in and from there is possible to visit the ProfileScreen, ResultsScreen and SurveyScreen using the appropriate buttons and also to go back to the login form in the MainScreen throught the Logout button. As indicated by its name this screen functionality is to serve as a menu from where is possible to go to all the app's functionality screens mention before and so its content consists of four buttons to possibilitate this navigation. The navigation to the ProfileScreen, ResultsScreen and SurveyScreen is made using the **navigate()** method again while when logging the user out of the system triggers the unmount of the MenuScreen from the MainScreen component, rendering its original content, the login form.
