@@ -1,4 +1,3 @@
-# ⚠️ UNDER CONSTRUCTION ⚠️ 
 # Description
 This section is dedicated to the Web application part of the system. The web application was built using the React framework, making it available for any browser. 
 
