@@ -61,5 +61,11 @@ The LogoutPage is activated when a system user, upon login, clicks on the displa
 ### ExpiredSessionPage (./client/src/pages/ExpiredSessionPage.js)
 The ExpiredSessionPage is activated when the user session expires, a timeout that is set on the server caching service. This page displays a button that, upon click, redirects the user to the LoginPage, allowing the user to login again.
 
+## Components (./client/src/components)
+On this directory are files like **Download.js, MainButton.js, UserItem.js, UserList.js**. These files represent modular components, representing a set of characteristics that compose a cohesive module that can be imported and reused.
+
+## Extension (./client/src/extension)
+The extension folder is the part of the system dedicated to hold the files containing the specific system features, in other other, the features implemented by each programmer so the application can solve a specific problem. Any change to the system must be contained to to this folder, respecting the functions and components provided in the template can added as much functions and components as needed.
+
 ## Configuration File (./client/src/extension/config.js)
 The **config.js** file allows the programmer to insert OAuth **credentials**, declare the **Server URL** and set the **homepage**. This last parameter of the configuration file, like the **Server URL**, is loaded to several components and functions of the web application and it declares what is the URL of the host service that the web application is stored. This is necessary to the routing service, since it requires the complete URL to redirect the user and not only the internal directory.
