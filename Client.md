@@ -53,4 +53,12 @@ This page, accessible throught the LandingPage navigation bar, allows a user to 
 The ResearcherPage is activated upon any researcher login, displaying a Header with a Logout button that redirects to the **LogoutPage**. This Researcher page can provide **Data Validation** to the system, displaying a list of answers. Each user answer is then presented to the researcher as well as a delete icon per item, able to delete it from the system.  This is done based on the scientific knowledge of the researcher, that upon error detection, is capable of deleting the respective item that is proven to be faulty or inaccurate. There is also displayed the **JSON Survey Submit** module that allows Researcher to submit a JSON containing the Survey to be used in the mobile application. Lastly, theres the **Download** button, that using [react-download-link](https://www.npmjs.com/package/react-download-link) can provide to the researcher the possibility to download all the complete answers or some fields, giving to the Researcher a JSON file that can be used in other external applications for data analysis.
 
 ### AdminPage (./client/src/pages/AdminPage.js)
-This page, accessible throught the LandingPage navigation bar, allows a new user to register in the system through the register survey found in this page. It requires a **name, email and password** input fields for the registration or an OAuth Buttons, allowing the user to register with third-party apps like Facebook or Google.
+The AdminPage is activated upon any administrator login, displaying a Header with a Logout button that redirects to the **LogoutPage**. This Administrator page can provide **User Type Changing** to the system, displaying a list of users. Each user is then presented to the researcher as well as a delete icon per item, able to delete it from the system and a toggle button that changes user type between user and researcher. 
+
+### LogoutPage (./client/src/pages/LogoutPage.js)
+The LogoutPage is activated when a system user, upon login, clicks on the displayed Header the Logout button, redirecting to this **LogoutPage**. This page displays a Logout button to confirm the user decision, being redirected to the LandingPage after logout.
+
+### ExpiredSessionPage (./client/src/pages/ExpiredSessionPage.js)
+The ExpiredSessionPage is activated when the user session expires, a timeout that is set on the server caching service. This page displays a button that, upon click, redirects the user to the LoginPage, allowing the user to login again.
+
+## Pages and Navigation
