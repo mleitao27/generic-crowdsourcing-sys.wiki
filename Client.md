@@ -61,4 +61,5 @@ The LogoutPage is activated when a system user, upon login, clicks on the displa
 ### ExpiredSessionPage (./client/src/pages/ExpiredSessionPage.js)
 The ExpiredSessionPage is activated when the user session expires, a timeout that is set on the server caching service. This page displays a button that, upon click, redirects the user to the LoginPage, allowing the user to login again.
 
-## Pages and Navigation
+## Configuration File (./client/src/extension/config.js)
+The **config.js** file allows the programmer to insert OAuth **credentials**, declare the **Server URL** and set the **homepage**. This last parameter of the configuration file, like the **Server URL**, is loaded to several components and functions of the web application and it declares what is the URL of the host service that the web application is stored. This is necessary to the routing service, since it requires the complete URL to redirect the user and not only the internal directory.
